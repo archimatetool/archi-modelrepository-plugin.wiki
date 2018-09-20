@@ -1,3 +1,14 @@
+### Version 0.2.6 - July 21 2017
+- [Undo Commit] Offer a choice of just undoing last commit or rolling back
+- [Undo Commit] Provide a proper choice
+- [Undo Commit] Implement as roll back to previous commit
+- Add option to amend last commit on Commit
+- Improve speed of some operations
+- Implement checksum to monitor local changes
+- Don't allow "amend" commit if already pushed
+- Don't warn about uncommitted changes when restoring to a commit
+- Fixes
+
 ### Version 0.2.5 - July 17 2017
 - Write object files using system line endings
 - Refine Refresh action
@@ -6,7 +17,7 @@
 - Use icons and tooltips to show local/remote in History
 - Set focus on message field in Commit dialog
 - Update Status Bar when Repo is selected
-- 
+- Fixes
 
 ### Version 0.2.4 - July 14 2017
 - Re-position overlay icons for status
