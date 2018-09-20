@@ -1,3 +1,9 @@
+### Version 0.2.4 - July 14 2017
+- Re-position overlay icons for status
+- Commit changes after conflict merge on Publish
+- Only merge when doing conflict on Publish
+- Fixes
+
 ### Version 0.2.3 - July 11 2017
 - Refresh repos and file system in background
 - Add Reset To Remote Commit Action
