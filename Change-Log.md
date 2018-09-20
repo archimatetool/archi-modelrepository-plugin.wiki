@@ -1,3 +1,14 @@
+### Version 0.2.8 - September 19 2017
+- Dependent on Archi 4.0.3
+- Add first version of command line plugin
+- Update JGit to 4.8
+- Ensure parent folder exists when saving credentials file
+- Global name/email taken from .gitconfig if it exists
+- Allow per-repo name/email
+
+### Version 0.2.7 - August 21 2017
+- Improve speed of some operations
+
 ### Version 0.2.6 - July 21 2017
 - [Undo Commit] Offer a choice of just undoing last commit or rolling back
 - [Undo Commit] Provide a proper choice
