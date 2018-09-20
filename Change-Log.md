@@ -1,3 +1,17 @@
+### Version 0.2.3 - July 11 2017
+- Refresh repos and file system in background
+- Add Reset To Remote Commit Action
+- Remove Revert Single Commit action
+- Make some actions clearer in their descriptions
+- Add "Restore to this commit" action
+- Show model name instead of repository name
+- Change some icons
+- Fix History Table not updating
+- Enable/disable some actions
+- Show status of repos with coloured icons
+- Improve Merge conflict handling
+- Fixes
+
 ### Version 0.2.2 - July 3 2017
 - Better merge conflict handling
 - Restore any open diagram editors when re-opening model
