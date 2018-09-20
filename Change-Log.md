@@ -9,7 +9,8 @@
 - Add "Extract Model From a Commit" action
 - Add/change menu items
 - Add "Revert to Commit" action 
-- 
+- Add "Undo Last Commit" action
+- Add "Open Model" action from Collaboration Workspace
 
 ### Version 0.1.0 - May 19 2017
 - First Release
