@@ -1,3 +1,13 @@
+### Version 0.2.5 - July 17 2017
+- Write object files using system line endings
+- Refine Refresh action
+- Update History View on part selection
+- Use different colour text if there are changes in tree
+- Use icons and tooltips to show local/remote in History
+- Set focus on message field in Commit dialog
+- Update Status Bar when Repo is selected
+- 
+
 ### Version 0.2.4 - July 14 2017
 - Re-position overlay icons for status
 - Commit changes after conflict merge on Publish
