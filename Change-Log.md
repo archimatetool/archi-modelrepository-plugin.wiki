@@ -1,3 +1,16 @@
+### Version 0.3.2 - February 19 2018
+- Update JGit to 4.10
+- Fix NPE if remote master not present and other update issues
+- Fixes
+
+### Version 0.3.1 - January 17 2018
+- Improve some icons
+- [CLI] Improved API
+
+### Version 0.3.0 - October 31 2017
+- Don't store user name/email in .gitconfig from commit dialog
+- Fixes
+
 ### Version 0.2.8 - September 19 2017
 - Dependent on Archi 4.0.3
 - Add first version of command line plugin
