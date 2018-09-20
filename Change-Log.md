@@ -1,3 +1,16 @@
+### Version 0.2.2 - July 3 2017
+- Better merge conflict handling
+- Restore any open diagram editors when re-opening model
+- Make a first commit when cloning from repo and no model exists
+- Fixes
+
+### Version 0.2.1 - June 15 2017
+- "Undo last commit" should also cancel changes in working tree
+- Refactor and simplify actions and username/pw retrieval
+- Display option to store username/pw in dialog window and delete credentials
+- Fixes
+- First stage in resolving conflicts
+
 ### Version 0.2.0 - June 12 2017
 - Add "Abort Changes" action
 - New icons
