@@ -1,3 +1,18 @@
+### Version 0.3.6 - September 11 2018
+- Fix lag caused by background fetch job
+
+### Version 0.3.5 - September 4 2018
+- Add missing library used for git gc
+
+### Version 0.3.4 - September 3 2018
+- Use Property Sections as changed in Archi 4.3
+- Improve background Fetch Job
+- Check for null and zero length credentials file
+- Fixes
+
+### Version 0.3.3 - March 27 2018
+- [CLI] Use file for storing password
+
 ### Version 0.3.2 - February 19 2018
 - Update JGit to 4.10
 - Fix NPE if remote master not present and other update issues
