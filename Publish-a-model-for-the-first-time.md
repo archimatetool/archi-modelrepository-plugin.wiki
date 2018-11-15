@@ -1,1 +1,0 @@
-This page explains how to publish a model for the first time to enable collaboration on it.
