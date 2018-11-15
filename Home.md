@@ -20,7 +20,7 @@ To install:
 4. The "Collaboration" menu should now be visible
 
 ### Configuration
-![settings](https://user-images.githubusercontent.com/5757396/48571237-a6a97880-e906-11e8-8b74-5a34ccee4e8e.png)
+![settings](https://user-images.githubusercontent.com/5757396/48575128-6ef3fe00-e911-11e8-8854-63eac9bc2ace.png)
 
 You can access configuration through the menu "Edit > Preferences".
 - The `local repository folder` is by default located in your profile (or equivalent on Mac and Linux). This folder contains local copies of all the models that you have in your workspace. In some aspects, it **is** your workspace. You can move it wherever you want if needed.
@@ -35,6 +35,11 @@ You can access configuration through the menu "Edit > Preferences".
 
 #### Key User Interface elements
 ![ui](https://user-images.githubusercontent.com/5757396/48572565-14a36f00-e90a-11e8-88ba-893ac188df61.png)
+
+- **Collaboration Workspace**: allows quick access to all ArchiMate models managed by this plugin. Model icon change depending on sync state. This state is also visible in the status bar when a model is selected.
+- **Change History tab**: show the list of commits done on selected model. Also allows access to older versions (`Extract model from this commit`) and rolling back changes (`Restore to this commit` and `Undo the lastest commit`).
+- **Collaboration menu**: offers access to all features. They apply to the currently active model (ie. the model owning the view being edited and in focus, or the one that contains the select element in the model tree).
+- **Toolbar**: offers quick access to main features. Also apply to the currently active model.
 
 
 **Work in progress**
