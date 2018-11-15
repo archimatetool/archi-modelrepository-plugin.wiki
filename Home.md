@@ -1,20 +1,23 @@
-Welcome to the archi-modelrepository-plugin wiki!
+Welcome to the archi-modelrepository-plugin (also known as Collaboration plugin) wiki!
 
 While this plugin is still mainly a work in progress, you'll find here some useful informations...
 
 ### Presentation
-This plugin is an extension to Archi that provides collaborative features. It basically allows you to share a model on a repository and work on it with other users. It is built upon already existing [Grafico plugin](https://github.com/archi-contribs/archi-grafico-plugin), so reading [Grafico wiki](https://github.com/archi-contribs/archi-grafico-plugin/wiki) can helps you understand how all this can work.
+This plugin is an extension to Archi that provides collaborative features. It basically allows you to share a model on a repository and work on it with other users.
+
+>If you are interrested by the underlying logic, note that it is built upon already existing [Grafico plugin](https://github.com/archi-contribs/archi-grafico-plugin), so reading [Grafico wiki](https://github.com/archi-contribs/archi-grafico-plugin/wiki) can helps you understand how all this can work.
 
 ### How it works
-The cornerstone is the [KISS](https://en.wikipedia.org/wiki/KISS_principle). This basically means that we avoid reinventing the wheel and use Git to manage the hard stuff (branch management, diff/merge...). From a technical point of view, the model repository itself is nothing more than a Git server into which we will create one git repository per model (containing the model saved in the [Grafico format](https://github.com/archi-contribs/archi-grafico-plugin/wiki/GRAFICO-explained)). The plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
+The cornerstone is the [KISS](https://en.wikipedia.org/wiki/KISS_principle). This basically means that we avoid reinventing the wheel and use Git (a source code management system) to manage the hard stuff (branch management, diff/merge...). But he plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
+
+>From a technical point of view, a model repository is nothing more than a Git server into which we will create one git repository per model (containing the model saved in the [Grafico format](https://github.com/archi-contribs/archi-grafico-plugin/wiki/GRAFICO-explained)).
 
 ### How to set it up
 To install:
-- This plugin requires Archi version 4
-- Download and move the jar file into the "plugins" folder of your Archi 4 installation (Mac users will have to right click on the Archi.app and select "Show Contents" to access this folder)
-- Restart Archi
-- Select the "Window -> Reset Window Layout" menu option
-- The new plugin tab appears below the Models Tree
+1. Download the Archi plug-in zip file from the [Archi plugin page](https://www.archimatetool.com/plugins/).
+2. If you are on Windows and have installed Archi with the installer, you need to run Archi as administrator to install a plug-in. You can do this from the desktop right-click menu on the Archi application or shortcut by selecting “Run as administrator”.
+3. In Archi, select “Install Archi Plug-in…” from the main Help menu. Navigate to the downloaded zip file and then, when prompted, allow Archi to restart. The plug-in will then be installed when Archi restarts.
+4. The "Collaboration" menu should now be visible
 
 ## How to use it
 Quick start:
