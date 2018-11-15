@@ -8,7 +8,7 @@ This plugin is an extension to Archi that provides collaborative features. It ba
 >If you are interrested by the underlying logic, note that it is built upon already existing [Grafico plugin](https://github.com/archi-contribs/archi-grafico-plugin), so reading [Grafico wiki](https://github.com/archi-contribs/archi-grafico-plugin/wiki) can helps you understand how all this can work.
 
 ### How it works
-The cornerstone is the [KISS](https://en.wikipedia.org/wiki/KISS_principle). This basically means that we avoid reinventing the wheel and use Git (a source code management system) to manage the hard stuff (branch management, diff/merge...). But he plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
+The cornerstone is the [KISS](https://en.wikipedia.org/wiki/KISS_principle). This basically means that we avoid reinventing the wheel and use Git (a source code management system) to manage the hard stuff (branch management, diff/merge...). But the plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
 
 >From a technical point of view, a model repository is nothing more than a Git server into which we will create one git repository per model (containing the model saved in the [Grafico format](https://github.com/archi-contribs/archi-grafico-plugin/wiki/GRAFICO-explained)).
 
@@ -19,7 +19,26 @@ To install:
 3. In Archi, select “Install Archi Plug-in…” from the main Help menu. Navigate to the downloaded zip file and then, when prompted, allow Archi to restart. The plug-in will then be installed when Archi restarts.
 4. The "Collaboration" menu should now be visible
 
-## How to use it
+### Configuration
+![settings](https://user-images.githubusercontent.com/5757396/48571237-a6a97880-e906-11e8-8b74-5a34ccee4e8e.png)
+
+You can access configuration through the menu "Edit > Preferences".
+- The `local repository folder` is by default located in your profile (or equivalent on Mac and Linux). This folder contains local copies of all the models that you have in your workspace. In some aspects, it **is** your workspace. You can move it wherever you want if needed.
+- Every commit is signed with your identity. This identity is composed by your `name`and your `email`. Set them as appropriated.
+  > Note that you can't change the signature of a commit!
+- The plugin will prompt for your credentials each time you have to connect to a server (ie. when refreshing or publishing a model). You can allow the plugin to store your credentials if you want a seemless experience. If you enable this option, you can then also decide to enable background fetch.
+  > Background fetch allows Archi to automatically get remote updates to update model status on the fly.
+- If the models you work with are stored on a server which is behind a web proxy, you have to configure it accordingly.
+  > Note that proxy support is currently experimental and will be use to connect to all of your models.
+
+### How to use it
+
+#### Key User Interface elements
+![ui](https://user-images.githubusercontent.com/5757396/48572565-14a36f00-e90a-11e8-88ba-893ac188df61.png)
+
+
+**Work in progress**
+
 Quick start:
 - Check out the new Preferences tab in Archi's Preferences dialog for global settings
 - You need to have a new empty git repository already setup on a git server
