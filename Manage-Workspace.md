@@ -1,6 +1,6 @@
 **WORK IN PROGRESS**
 
-**Add local model to Workspace**
+### Add local model to Workspace
 The easiest way to enable collaboration work on an existing or newly created model is:
 - Create a new Git repository on your Git server (can be any cloud or on premise solution like [GitHub](https://github.com), [BitBucket](https://bitbucket.org), [GitLab](https://about.gitlab.com)...).
 - Open (or create) your model.
@@ -12,6 +12,14 @@ The easiest way to enable collaboration work on an existing or newly created mod
   > Don't confuse the URL of the web page with the URL of the Git repository (which usually ends with `.git`)!
 - The model will be added to the Collaboration Workspace and publish on the Git server
 
-**Import a model**. This action guides the user in importing a model contained in the model repository. The user will be guided and will have to enter the URL to access the model as well as the username and password. The model is then imported and opened. Technically this action creates a local clone of the remote git repository containing the model.
+### Import a model
+This action guides the user in importing a model contained on a Git server.
 
-**Delete a model**. This action deletes the local copy of a remote model and removes it from the list of models. Remote model is not impacted.
+>(should be translated from french) Une fois un modèle basculé en mode collaboratif et publié sur le serveur, il est possible de l’importer depuis un autre poste via le menu « Collaboration > Import Remote Model to Workspace » :
+
+![import-to-workspace](https://user-images.githubusercontent.com/5757396/48580099-8c7b9480-e91e-11e8-8204-c9ecc4257808.png)
+
+>(should be translated from french) Dans la boite de dialogue suivante, renseigner l’URL du dépôt Git, ainsi que le nom d’utilisateur sur le système de gestion de source et le mot de passe associé.
+
+### Delete a model
+This action deletes the local copy of a remote model and removes it from the list of models. Remote model is not impacted.
