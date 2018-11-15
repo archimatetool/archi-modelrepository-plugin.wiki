@@ -1,1 +1,0 @@
-This page explains how to import a model in Archi
