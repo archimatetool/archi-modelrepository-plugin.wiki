@@ -1,4 +1,4 @@
-### Version 0.4.0 Alpha - December 12 2018
+### Version 0.4.0 Alpha - December 11 2018
 - Preliminary support for branching
 - Improved Merge Conflict handler and dialog uses visual compare
 - Add Credentials Edit to Properties view
