@@ -1,3 +1,11 @@
+### Version 0.4.0 Alpha - December 12 2018
+- Improved Merge Conflict handler and dialog uses visual compare
+- Swap order of two menu items to be consistent
+- Fix toolbar items incorrect enabled state
+- Refactor background jobs and add a preference to fetch in background
+- Sort repository names in view
+- Refactor actions to use different progress handling
+
 ### Version 0.3.6 - September 11 2018
 - Fix lag caused by background fetch job
 
