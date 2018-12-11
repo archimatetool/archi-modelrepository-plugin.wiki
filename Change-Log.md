@@ -1,10 +1,16 @@
 ### Version 0.4.0 Alpha - December 12 2018
+- Preliminary support for branching
 - Improved Merge Conflict handler and dialog uses visual compare
+- Add Credentials Edit to Properties view
 - Swap order of two menu items to be consistent
 - Fix toolbar items incorrect enabled state
 - Refactor background jobs and add a preference to fetch in background
 - Sort repository names in view
 - Refactor actions to use different progress handling
+- Update to JGit 4.11
+- Use UNIX line endings in all cases
+- Disable background Fetch Job if authentication fails
+- Add some new icons
 
 ### Version 0.3.6 - September 11 2018
 - Fix lag caused by background fetch job
