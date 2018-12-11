@@ -8,7 +8,7 @@
 - Sort repository names in view
 - Refactor actions to use different progress handling
 - Update to JGit 4.11
-- Use UNIX line endings in all cases
+- Use unix line endings in all cases
 - Disable background Fetch Job if authentication fails
 - Add some new icons
 - Use Virtual Lazy loading for History Table Viewer
