@@ -11,6 +11,8 @@
 - Use UNIX line endings in all cases
 - Disable background Fetch Job if authentication fails
 - Add some new icons
+- Use Virtual Lazy loading for History Table Viewer
+- Don't amend last commit on Refresh (pull)
 
 ### Version 0.3.6 - September 11 2018
 - Fix lag caused by background fetch job
