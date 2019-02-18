@@ -49,3 +49,13 @@ Issues:
   - Merge the branch into the model: this will update model as expected
 
 ## Proposed feature list
+Still a work in progress, but should be something like:
+- Being able to import an external-model into a new orphan branch, which should involve
+  1. Prompt the user for the external-model file path and the name of the branch to create
+  1. Check-out a new, empty, orphan branch
+  1. Load the external-model and export it as grafico into the working tree
+  1. Commit (which makes the new orphan-branch visible)
+- Being able to replace a main-model by an external-model
+  1. Prompt the user for the external-model file path and confirmation (content of the main-model will be erased and replaced)
+  1. Load the external-model and export it as grafico into the working tree
+  1. Commit 
