@@ -1,5 +1,10 @@
-### Version 0.4.0 - February 19 2018
-- Preliminary support for branching
+### Version 0.5.0 beta - February 19 2018
+- Support for SSH URLs and SSH keys. See this
+- Ensure remote branch is deleted after online merge
+- Save checksum after merge operation
+
+### Version 0.4.0 - February 19 2019
+- Support for branching
 - Improved Merge Conflict handler and dialog uses visual compare
 - Add Credentials Edit to Properties view
 - Swap order of two menu items to be consistent
