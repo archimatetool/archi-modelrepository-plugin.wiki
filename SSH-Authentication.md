@@ -44,3 +44,4 @@ Typical SSH URLs are like the following:
 
 `git@github.com:archimatetool/archi-modelrepository-plugin.git`
 `git@bitbucket.org:User/project.git`
+`ssh://user@host.example.com`
