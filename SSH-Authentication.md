@@ -43,5 +43,7 @@ Once SSH has been configured, it's simply a case of using the appropriate URL wh
 Typical SSH URLs are like the following:
 
 `git@github.com:archimatetool/archi-modelrepository-plugin.git`
+
 `git@bitbucket.org:User/project.git`
+
 `ssh://user@host.example.com`
