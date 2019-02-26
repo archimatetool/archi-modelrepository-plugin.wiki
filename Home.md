@@ -12,4 +12,5 @@
 * Manage Branches
   * [[Create and Delete Branches]]
   * [[Merge Branches]]
+* [[SSH Authentication]]
 * [[Change Log|Change-Log]]
