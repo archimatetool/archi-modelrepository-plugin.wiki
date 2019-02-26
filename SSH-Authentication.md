@@ -4,6 +4,10 @@ Version 0.5.0 of the collaboration plug-in supports SSH authentication as well a
 
 This requires the user to do some manual configuration outside of Archi.
 
+## SSH or HTTPS?
+
+Please read this - https://help.github.com/en/articles/which-remote-url-should-i-use
+
 ## Setting up private and public keys
 
 Here's an example of how to create SSH key files and add a public key to GitHub.
@@ -36,5 +40,7 @@ In Archi's Preferences, select the "Collaboration" tab and, in the "SSH Authenti
 
 Once SSH has been configured, it's simply a case of using the appropriate URL when setting up a repository based model in the Collaboration Workspace. For example, when cloning a model or adding a model to the workspace, simply enter the URL of the online repository. Unlike HTTPS connections no user name or password is required as this is stored in the SSH key file.
 
-Typical SSH URLs are:
+Typical SSH URLs are like the following:
 
+`git@github.com:archimatetool/archi-modelrepository-plugin.git`
+`git@bitbucket.org:User/project.git`
