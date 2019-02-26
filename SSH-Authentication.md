@@ -30,4 +30,4 @@ https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 
 ## Setting the key file in Archi
 
-In Archi#s Preferences, select the 
+In Archi's Preferences, select the "Collaboration" tab and, in the "SSH Authentication" section set the SSH key file (in the example above this is `~/.ssh/id_rsa`) and if the key file requires an identity password enter this too.
