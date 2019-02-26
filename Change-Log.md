@@ -1,5 +1,5 @@
 ### Version 0.5.0 beta - February 19 2018
-- Support for SSH URLs and SSH keys. See this
+- Support for SSH URLs and SSH keys. See [[SSH-Authentication]]
 - Ensure remote branch is deleted after online merge
 - Save checksum after merge operation
 
