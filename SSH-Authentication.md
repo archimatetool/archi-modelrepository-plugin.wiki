@@ -31,3 +31,10 @@ https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 ## Setting the key file in Archi
 
 In Archi's Preferences, select the "Collaboration" tab and, in the "SSH Authentication" section set the SSH key file (in the example above this is `~/.ssh/id_rsa`) and if the key file requires an identity password enter this too.
+
+## Using SSH in Archi
+
+Once SSH has been configured, it's simply a case of using the appropriate URL when setting up a repository based model in the Collaboration Workspace. For example, when cloning a model or adding a model to the workspace, simply enter the URL of the online repository. Unlike HTTPS connections no user name or password is required as this is stored in the SSH key file.
+
+Typical SSH URLs are:
+
