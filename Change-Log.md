@@ -1,7 +1,13 @@
-### Version 0.5.0 beta - February 19 2018
+### Version 0.5.0 - In Progress
 - Support for SSH URLs and SSH keys. See [[SSH-Authentication]]
+- Preferences tab re-organised
+- Add preference for fetch in background interval
+- Better progress dialogs for actions and multiple actions
 - Ensure remote branch is deleted after online merge
-- Save checksum after merge operation
+- Save checksum after merge and refresh operations
+- Trap possible NPE in some rare cases
+- Fix ClassCastException in Branches Viewer if Repo is deleted
+
 
 ### Version 0.4.0 - February 19 2019
 - Support for branching
