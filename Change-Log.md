@@ -1,4 +1,4 @@
-### Version 0.5.0 - In Progress
+### Version 0.5.0 - March 4 2019
 - Support for SSH URLs and SSH keys. See [[SSH-Authentication]]
 - Preferences tab re-organised
 - Add preference for fetch in background interval
