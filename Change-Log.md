@@ -3,6 +3,7 @@
 - Preferences tab re-organised
 - Add preference for fetch in background interval
 - Better progress dialogs for actions and multiple actions
+- Show http and ssh credentials fields in Properties view
 - Ensure remote branch is deleted after online merge
 - Save checksum after merge and refresh operations
 - Trap possible NPE in some rare cases
