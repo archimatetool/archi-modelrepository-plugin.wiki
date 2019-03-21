@@ -17,13 +17,12 @@ This example uses Windows and a Git Bash terminal.
 ### Create the files:
 
 1. `ssh-keygen -t rsa -b 4096 -m PEM -C "yourGitHubEmailAddress"`
-2. Enter a pass-phrase when prompted
-3. `eval $(ssh-agent -s)`
-4. `ssh-add ~/.ssh/id_rsa`
+2. Enter a file name into which to save the key (the default is `id_rsa` but you might want a different one)
+3. Enter a pass-phrase when prompted
 
 ### Add to GitHub:
 
-1. Copy the public key to clipboard with `clip < ~/.ssh/id_rsa.pub`
+1. Assuming the file name you chose was `id_rsa`, the public key file will be `id_rsa.pub. Copy the public key to clipboard with `clip < ~/.ssh/id_rsa.pub`or substitute the `*.pub` file name if you chose a different one.
 2. At GitHub create a new key at https://github.com/settings/keys and paste the contents of the clipboard
 
 For more information see the following:
