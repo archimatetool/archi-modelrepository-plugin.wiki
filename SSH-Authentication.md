@@ -22,7 +22,7 @@ This example uses Windows and a Git Bash terminal.
 
 ### Add to GitHub:
 
-1. Assuming the file name you chose was `id_rsa`, the public key file will be `id_rsa.pub`. Copy the public key to clipboard with `clip < ~/.ssh/id_rsa.pub`or substitute the `*.pub` file name if you chose a different one.
+1. Assuming the file name you chose was `id_rsa`, the public key file will be `id_rsa.pub`. Copy the public key to clipboard with `clip < ~/.ssh/id_rsa.pub`(change the `*.pub` file name if you chose a different one.)
 2. At GitHub create a new key at https://github.com/settings/keys and paste the contents of the clipboard
 
 For more information see the following:
