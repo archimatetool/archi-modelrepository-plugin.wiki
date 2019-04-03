@@ -1,3 +1,16 @@
+### Version 0.5.1 - April 3 2019
+- Keep focus on originating View when opening new View from toolbar and sync with Models Tree
+- Fix possible -1 index value on Combo box in Conflicts Dialog
+- Workaround for Mac focus bug in Property Sections
+- Add Proxy setting `jdk.http.auth.proxying.disabledSchemes=""`
+- Check empty URL string when parsing URL for SSH or HTTPS
+- ProxyAuthenticator - add logging and don't test connection with no port set
+- Check backward compatibility when loading a model
+- [ACLI] Check for null when importing model
+- Check and handle errors to do with unknown features from different model versions
+- Double-click switches branch in Branches View
+
+
 ### Version 0.5.0 - March 4 2019
 - Support for SSH URLs and SSH keys. See [[SSH-Authentication]]
 - Preferences tab re-organised
