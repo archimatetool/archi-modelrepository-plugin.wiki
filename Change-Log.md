@@ -1,3 +1,9 @@
+### Version 0.5.2 - July 8 2019
+- [GraficoModelImporter] Don't set referenced diagram components
+- [GraficoModelImporter] Resolve Proxies before model compatibility test
+- [ACLI] Add a Command Stack when loading a model
+
+
 ### Version 0.5.1 - April 3 2019
 - Keep focus on originating View when opening new View from toolbar and sync with Models Tree
 - Fix possible -1 index value on Combo box in Conflicts Dialog
