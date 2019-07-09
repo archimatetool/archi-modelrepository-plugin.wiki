@@ -1,8 +1,14 @@
 ### How it works
-The cornerstone is the [KISS](https://en.wikipedia.org/wiki/KISS_principle). This basically means that we avoid reinventing the wheel and use Git (a source code management system) to manage the hard stuff (branch management, diff/merge...). But the plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
+Archi used to be a single user solution with no collaboration feature. This changed with the creation, some years ago, of the model repository plugin, usually known as the collaboration plugin.
 
->From a technical point of view, a model repository is nothing more than a Git server into which we will create one git repository per model (containing the model saved in the [Grafico format](https://github.com/archi-contribs/archi-grafico-plugin/wiki/GRAFICO-explained)).
->If you are interrested by the underlying logic, note that it is built upon already existing [Grafico plugin](https://github.com/archi-contribs/archi-grafico-plugin), so reading [Grafico wiki](https://github.com/archi-contribs/archi-grafico-plugin/wiki) can helps you understand how all this can work.
+The plugin follows the [KISS](https://en.wikipedia.org/wiki/KISS_principle) principle: instead of reinventing the wheel and implementing the whole set of collaboration features, it uses Git (a source code management system) to manage the hard stuff (branch management, diff/merge...). But the plugin manages all the "plumbing" needed to provide a good user experience without requiring Git knowledge.
+
+From a technical point of view, a model repository is nothing more than a Git server into which you’ll have one git repository per model. Each of those repositories (that you’ll have to create by yourself) will contain a single ArchiMate model stored in a set of [XML](https://github.com/archi-contribs/archi-grafico-plugin/wiki/GRAFICO-explained) files. Each file contains the description of a single object (element, relationship or view).
+
+If you are interrested by the underlying logic, note that it is built upon already existing [Grafico plugin](https://github.com/archi-contribs/archi-grafico-plugin), so reading [Grafico wiki](https://github.com/archi-contribs/archi-grafico-plugin/wiki) can helps you understand how all this can work.
+
+>**Important**: you shouldn’t use merge, pull requests or similar features from your Git server as this would most certainly lead to model corruption. Though based on Git, the collaboration plugin adds several anti-corruption actions while performing these operations.
+
 
 ### Key User Interface elements
 ![ui](https://user-images.githubusercontent.com/5757396/48572565-14a36f00-e90a-11e8-88ba-893ac188df61.png)
