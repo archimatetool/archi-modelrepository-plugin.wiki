@@ -3,7 +3,7 @@
 ### Add local model to Workspace
 The easiest way to enable collaboration work on an existing or newly created model is:
 - Create a new Git repository on your Git server (can be any cloud or on premise solution like [GitHub](https://github.com), [BitBucket](https://bitbucket.org), [GitLab](https://about.gitlab.com)...).
-- Open (or create) your model.
+- Open (or create) your model in Archi.
 - Open Collaboration menu and select "Add local model to workspace and publish"
 
 ![publishfirst](https://user-images.githubusercontent.com/5757396/44410026-d04f3f80-a563-11e8-9c1b-36e881d4749b.png)
