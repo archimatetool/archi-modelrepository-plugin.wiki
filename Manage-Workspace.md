@@ -22,5 +22,5 @@ Once a model has been switched to collaborative mode and published on the server
 1. The model will be added to the Collaboration Workspace.
 
 ### Delete a model
-When you no longer wish to work on a model, you can remove it from your workspace through the "Collaboration > Delete Model from Workspace”. You’ll then be prompted to confirm.
+When you no longer wish to work on a model, you can remove it from your workspace through the "Collaboration > Delete Model from Workspace” menu action. You’ll then be prompted to confirm.
 > This action only deletes your local copy. The remote model stored on the Git server will not be impacted.
