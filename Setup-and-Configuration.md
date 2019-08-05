@@ -1,8 +1,7 @@
 ### Setup
-1. Download the Archi plug-in zip file from the [Archi plugin page](https://www.archimatetool.com/plugins/).
-2. If you are on Windows and have installed Archi with the installer, you need to run Archi as administrator to install a plug-in. You can do this from the desktop right-click menu on the Archi application or shortcut by selecting “Run as administrator”.
-3. In Archi, select “Install Archi Plug-in…” from the main Help menu. Navigate to the downloaded zip file and then, when prompted, allow Archi to restart. The plug-in will then be installed when Archi restarts.
-4. The "Collaboration" menu should now be visible
+1. Download the Archi plug-in zip file from the [Archi plugins page](https://www.archimatetool.com/plugins/).
+2. In Archi, select "Manage Plug-ins..." from the main Help menu. From the Plug-ins Manager window, select "Install New..." and select the zip file and then, when prompted, allow Archi to restart.
+3. The "Collaboration" menu should now be visible
 
 ### Configuration
 ![settings](https://user-images.githubusercontent.com/5757396/48575128-6ef3fe00-e911-11e8-8854-63eac9bc2ace.png)
