@@ -1,3 +1,8 @@
+### Version 0.5.3 - October 18 2019
+- Add confirmation dialog when extracting model from a commit
+- Update to JGit 5.3
+
+
 ### Version 0.5.2 - July 8 2019
 - [GraficoModelImporter] Don't set referenced diagram components
 - [GraficoModelImporter] Resolve Proxies before model compatibility test
