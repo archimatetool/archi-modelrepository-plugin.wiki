@@ -15,4 +15,5 @@
   * [[Create and Delete Branches]]
   * [[Merge Branches]]
 * [[SSH Authentication]]
+* [[Use SSL/TLS with local or private PKI]]
 * [[Change Log|Change-Log]]
