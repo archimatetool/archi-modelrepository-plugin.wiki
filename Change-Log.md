@@ -1,3 +1,10 @@
+### Version 0.5.4 - February 28 2020
+- Requires Archi 4.6
+- Commit Dialog supports Ctrl+Enter for dialog completion and tab traversal
+- Catch and display JGitInternal exceptions when displaying the error dialog (these are normally internal exceptions)
+- Remove mention of "in an encrypted file" for UserNamePasswordDialog
+
+
 ### Version 0.5.3 - October 18 2019
 - Add confirmation dialog when extracting model from a commit
 - Update to JGit 5.3
