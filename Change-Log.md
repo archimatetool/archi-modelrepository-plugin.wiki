@@ -1,3 +1,10 @@
+### Version 0.6.0 - In Beta
+- Throw exception if image bytes not loaded
+- Set longpaths=true in git config file for new repos (allows garbage collection)
+- Close model before calling GraficoModelImporter so images are loaded (#125)
+- Fix model not updating when switching branch and not doing a manual commit (#126)
+- Change method and order of closing, saving and opening a model in GraficoModelImporter and GraficoModelLoader (#127)
+
 ### Version 0.5.4 - February 28 2020
 - Requires Archi 4.6
 - Commit Dialog supports Ctrl+Enter for dialog completion and tab traversal
