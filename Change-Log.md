@@ -1,5 +1,5 @@
-### Version 0.6.0 - In Beta
-- Throw exception if image bytes not loaded
+### Version 0.6.0 - March 25 2020
+- Throw exception if image bytes are not loaded
 - Set longpaths=true in git config file for new repos (allows garbage collection)
 - Close model before calling GraficoModelImporter so images are loaded (#125)
 - Fix model not updating when switching branch and not doing a manual commit (#126)
