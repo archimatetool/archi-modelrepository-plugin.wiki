@@ -1,3 +1,8 @@
+### Version 0.6.1 - March 31 2020
+- Check if index.lock file exists and delete it
+- Catch more general Exceptions
+- Check PushResult when publishing and show errors (if any)
+
 ### Version 0.6.0 - March 25 2020
 - Throw exception if image bytes are not loaded
 - Set longpaths=true in git config file for new repos (allows garbage collection)
