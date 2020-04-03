@@ -1,3 +1,7 @@
+### Version 0.6.2 - April 3 2020
+- ResetToLocal state after a successful merge but a failed GraficoModelLoader - fixes #130
+- Fix regression of not displaying model name in Collaboration Workspace window
+
 ### Version 0.6.1 - March 31 2020
 - Check if index.lock file exists and delete it
 - Catch more general Exceptions
