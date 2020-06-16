@@ -12,7 +12,7 @@ Some things to check:
 
 * Proxy configuration (if in use)
 * Git server using a self-signed certificate or one from a custom PKI (in such case the certificate must be manually added to the JVM's truststore)
-* Access right in Git platform
+* Access rights in Git platform
 * Git platform access management based on user/password on the web frontend but requiring a token for repositories
 * Git platform access management based on SSO on the web frontend but requiring a user/password or a token for repositories
 * On some occasions, JGit (the Java based implementation of Git) can try to use your local and native git client, leading to some issues
