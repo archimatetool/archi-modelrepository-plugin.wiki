@@ -1,3 +1,24 @@
+### Version 0.7.0 - TBD
+- [Encryption] Passwords are now securely encrypted with a key
+- [Encryption] Use a primary password to unlock the encryption key
+- [Encryption] Add Preferences to set the primary password to secure the encryption key
+- [Encryption] Allow minimum constraints for the primary password to be set in an ini file
+- [Encryption] Allow timeouts for passwords to be set in an ini file
+- [Branches] Change "Deleted" status to "Orphaned"
+- [Branches] Add "Clean Selected Orphaned Branches" action
+- [Branches] Allow to switch branch without committing changes and warn on conflict
+- [Branches] Show more information about a branch in the Branches Table
+- [Branches] Update status of remote branches that have been deleted
+- [Branches] Ensure current branch is set to remote tracking when pushing
+- Use JGit 5.9.0
+- Fix for proxy credentials being used for repository credentials
+- Add "Refresh Model" context menu to Repository Workspace tab
+- Show a progress monitor on long running tasks
+- Many fixes and refactorings in the code
+- Create a local folder name appended with number if folder already exists
+- Allow dot and forward slash characters in branch names
+- Ensure model is saved before aborting changes
+
 ### Version 0.6.2 - April 3 2020
 - ResetToLocal state after a successful merge but a failed GraficoModelLoader - fixes #130
 - Fix regression of not displaying model name in Collaboration Workspace window
