@@ -1,18 +1,37 @@
 ### Setup
-1. Download the Archi plug-in zip file from the [Archi plugins page](https://www.archimatetool.com/plugins/).
-2. In Archi, select "Manage Plug-ins..." from the main Help menu. From the Plug-ins Manager window, select "Install New..." and select the zip file and then, when prompted, allow Archi to restart.
+1. Download the Archi plug-in zip file from the [Archi plugins page](https://www.archimatetool.com/plugins/)
+2. In Archi, select "Manage Plug-ins..." from the main Help menu. From the Plug-ins Manager window, select "Install New..." and select the plug-in file and then, when prompted, allow Archi to restart
 3. The "Collaboration" menu should now be visible
 
 ### Configuration
 
+You can access the configuration options through Archi's Preferences.
+
 ![collab_prefs](https://user-images.githubusercontent.com/600504/104308844-2d4b4780-54c9-11eb-83e2-e18e6f6e88f4.png)
 
-You can access the configuration through Archi's Preferences.
+#### Global User Details
 
-- The `local repository folder` is by default located in your profile (or equivalent on Mac and Linux). This folder contains local copies of all the models that you have in your workspace. In some aspects, it **is** your workspace. You can move it wherever you want if needed.
-- Every commit is signed with your identity. This identity is composed by your `name`and your `email`. Set them as appropriated.
-  > Note that you can't change the signature of a commit!
-- The plugin will prompt for your credentials each time you have to connect to a server (ie. when refreshing or publishing a model). You can allow the plugin to store your credentials if you want a seamless experience. If you enable this option, you can then also decide to enable background fetch.
-  > Background fetch allows Archi to automatically get remote updates to update model status on the fly.
-- If the models you work with are stored on a server which is behind a web proxy, you have to configure it accordingly.
-  > Note that proxy support is currently experimental and will be use to connect to all of your models.
+Every commit is signed with your identity. This identity is composed by your `name` and your `email`. Set them as per your requirements.
+
+> Note that you can't change the signature of a commit!
+
+
+#### Workspace
+
+The `Collaboration Workspace folder` is by default located in Archi's home folder. This folder contains local copies of all the models that you have in your workspace. In some aspects, it **is** your workspace. You can change this location if required.
+
+If you want the models to refresh in the background, set this here. Background fetch allows Archi to automatically get remote updates to update model status.
+
+#### Authentication
+
+For all actions a primary password is required. You cans et or change this here. This primary password secures an encryption key that is used to encrypt all other passwords - passwords for each repository, the password that secures the SSH identity (if used) and the password that secures the Proxy settings (if used).
+
+`SSH` - if using SSH repositories set the path to the identity file and password here. If you only use HTTPS don't set this.
+
+`HTTP` - If not enabled you will be prompted for your credentials each time you have to connect to a server (i.e. when refreshing or publishing a model). You can enable this option if you want a seamless experience.
+
+#### Proxy
+
+If the models you work with are stored on a server which is behind a web proxy, you can configure that here.
+
+> Note that if proxy support is enable it will be used to connect to all of your models.
