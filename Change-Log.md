@@ -1,4 +1,4 @@
-### Version 0.7.0 - TBD
+### Version 0.7.0 - January 14 2021
 - [Encryption] Passwords are now securely encrypted with a key
 - [Encryption] Use a primary password to unlock the encryption key
 - [Encryption] Add Preferences to set the primary password to secure the encryption key
