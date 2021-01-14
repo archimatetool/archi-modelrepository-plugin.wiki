@@ -24,7 +24,7 @@ If you want the models to refresh in the background, set this here. Background f
 
 #### Authentication
 
-For all actions a primary password is required. You cans et or change this here. This primary password secures an encryption key that is used to encrypt all other passwords - passwords for each repository, the password that secures the SSH identity (if used) and the password that secures the Proxy settings (if used).
+For all actions a primary password is required. You can set or change this here. This primary password secures an encryption key that is used to encrypt all other passwords - passwords for each repository, the password that secures the SSH identity (if used) and the password that secures the Proxy settings (if used).
 
 `SSH` - if using SSH repositories set the path to the identity file and password here. If you only use HTTPS don't set this.
 
