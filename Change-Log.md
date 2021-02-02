@@ -1,3 +1,6 @@
+### Version 0.7.1 - February 2 2021
+- Fix primary password cannot be saved if parent folder does not exist yet
+
 ### Version 0.7.0 - January 14 2021
 - [Encryption] Passwords are now securely encrypted with a key
 - [Encryption] Use a primary password to unlock the encryption key
