@@ -20,7 +20,7 @@ If you are interrested by the underlying logic, note that it is built upon alrea
 
 ### Quick start
 - You need to have a new empty git repository already setup on a git server
-- Ensure the default branch on the git server is "master" ("main" will be supported in a future version)
+- *Ensure the default branch on the git server is named "master" ("main" will be supported in a future version)*
 - To add the model from the repository locally, select the first toolbar button in the plugin tab (the green cross). This will clone the repository and create a new blank model
 - Work as usual on your model and save it whenever you want
 - When you're ready to commit your changes, then choose "Commit Changes" (this can be done offline)
