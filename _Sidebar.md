@@ -11,6 +11,5 @@
   * [[Merge Branches]]
 * [[SSH Authentication]]
 * [[Use SSL/TLS with local or private PKI]]
-* [Container image for CI jobs](/WoozyMasta/archimate-ci-image/blob/master/README.md)
 * [[Troubleshooting Connection Issues]]
 * [[Change Log|Change-Log]]
