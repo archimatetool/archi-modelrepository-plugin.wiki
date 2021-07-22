@@ -11,5 +11,6 @@
   * [[Merge Branches]]
 * [[SSH Authentication]]
 * [[Use SSL/TLS with local or private PKI]]
+* [[Continuous Integration pipelines]]
 * [[Troubleshooting Connection Issues]]
 * [[Change Log|Change-Log]]
