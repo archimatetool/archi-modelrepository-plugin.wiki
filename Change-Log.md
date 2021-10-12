@@ -1,4 +1,4 @@
-### Version 0.8.0 - October 14 2021
+### Version 0.8.0 - October 12 2021
 - Handle Specialization types when loading and saving
 - Requires Archi 4.9
 
