@@ -1,3 +1,7 @@
+### Version 0.8.0 - October 14 2021
+- Handle Specialization types when loading and saving
+- Requires Archi 4.9
+
 ### Version 0.7.1 - February 2 2021
 - Fix primary password cannot be saved if parent folder does not exist yet
 
