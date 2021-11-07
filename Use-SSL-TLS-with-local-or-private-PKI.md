@@ -9,6 +9,8 @@ If some of your models rely on SSL/TLS certificates, you have can add them to th
    1. Enter the following command: `.\keytool -keystore ..\lib\security\cacerts -importcert -alias <alias> -file <certificate_filename>`, where `<alias>` is a short description of the certificate to be added, and `<certificate_filename>`is the full path to the certificate.
    1. Type the password for the keystore at the “Password” prompt and press Enter. The default Java password for the `cacerts` file is “changeit”.
 
+Be sure to import all of the certificates in the certificate chain, including root and intermediate certificates.
+
 ## Make Archi use your OS's certificate
 On Windows, you need the following parameters in the Archi.ini to tell the JRE to use the specified Certificate Manager:
 ````
