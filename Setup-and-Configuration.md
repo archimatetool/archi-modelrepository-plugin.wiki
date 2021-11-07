@@ -35,3 +35,17 @@ For all actions a primary password is required. You can set or change this here.
 If the models you work with are stored on a server which is behind a web proxy, you can configure that here.
 
 > Note that if proxy support is enable it will be used to connect to all of your models.
+
+#### TLS (SSL) Troubleshooting
+
+Some git repositories are hosted by servers that have certificates that the JRE used by Archi cannot verify. This is because the JRE certificate store does not have a complete certificate chain for these servers. This is the case when companies have issued their own certificates.
+
+A temporary work around to see whether this might be the case is to disable certificate verification by editing the git config file, either globally or just for the local repository.  The global location is `C:\Users\[username]\.gitconfig`, and the following settings will disable SSL verification:
+
+```
+[https]
+	sslVerify = false
+[http]
+	sslVerify = false
+```
+
