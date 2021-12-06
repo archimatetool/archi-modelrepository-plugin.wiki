@@ -1,3 +1,6 @@
+### Version 0.8.1 - December 6 2021
+- Don't allow DTD parsing in XML loading
+
 ### Version 0.8.0 - October 12 2021
 - Handle Specialization types when loading and saving
 - Requires Archi 4.9
