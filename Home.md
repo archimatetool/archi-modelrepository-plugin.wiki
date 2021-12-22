@@ -19,5 +19,5 @@
   * [[Use SSL/TLS with local or private PKI]]
   * [[SSH Authentication]]
 * Other Resources
-  * [[Troubleshooting Connection Issues]]
+  * [Container image for CI jobs](https://github.com/WoozyMasta/archimate-ci-image)
 * [[Change Log|Change-Log]]
