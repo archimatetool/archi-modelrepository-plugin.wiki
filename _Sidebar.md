@@ -9,7 +9,10 @@
 * Manage Branches
   * [[Create and Delete Branches]]
   * [[Merge Branches]]
-* [[SSH Authentication]]
-* [[Use SSL/TLS with local or private PKI]]
-* [[Troubleshooting Connection Issues]]
+* Connection, Authentication & Security
+  * [[Troubleshooting Connection Issues]]
+  * [[Use SSL/TLS with local or private PKI]]
+  * [[SSH Authentication]]
+* Other Resources
+  * [[Troubleshooting Connection Issues]]
 * [[Change Log|Change-Log]]
