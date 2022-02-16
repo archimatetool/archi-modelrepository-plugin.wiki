@@ -1,3 +1,7 @@
+### Version 0.8.2 - February 16 2022
+- [ACLI] Fix possible NPE when using SSH with no password
+- Allow multi-select in Conflicts Dialog table for Mine/Theirs bulk change
+
 ### Version 0.8.1 - December 6 2021
 - Don't allow DTD parsing in XML loading
 
