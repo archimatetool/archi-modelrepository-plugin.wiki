@@ -16,7 +16,7 @@ This example uses Windows and a Git Bash terminal.
 
 ### Create the files:
 
-1. `ssh-keygen -t ecdsa -b 256 -m PEM -C "yourGitHubEmailAddress"` - **Ensure you use the `-m PEM` option!**
+1. `ssh-keygen -t ecdsa -b 521 -m PEM -C "yourGitHubEmailAddress"` - **Ensure you use the `-m PEM` option!**
 2. Enter a file name into which to save the key (the default is `id_ecdsa` but you might want a different one)
 3. Enter a pass-phrase when prompted
 
