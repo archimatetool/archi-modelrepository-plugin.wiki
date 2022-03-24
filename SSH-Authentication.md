@@ -1,6 +1,6 @@
 ## SSH
 
-Version 0.5.0 of the collaboration plug-in supports SSH authentication as well as username/password authentication for HTTPS connections.
+coArchi supports SSH authentication as well as username/password authentication for HTTPS connections.
 
 This requires the user to do some manual configuration outside of Archi.
 
