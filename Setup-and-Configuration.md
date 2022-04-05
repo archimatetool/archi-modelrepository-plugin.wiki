@@ -11,7 +11,7 @@ You can access the configuration options through Archi's Preferences.
 
 #### Global User Details
 
-Every commit is signed with your identity. This identity is composed by your `name` and your `email`. Set them as per your requirements.
+Every commit is signed with your identity. This identity comprises your `name` and your `email`. Set them as per your requirements.
 
 > Note that you can't change the signature of a commit!
 
@@ -26,7 +26,7 @@ If you want the models to refresh in the background, set this here. Background f
 
 For all actions a primary password is required. You can set or change this here. This primary password secures an encryption key that is used to encrypt all other passwords - passwords for each repository, the password that secures the SSH identity (if used) and the password that secures the Proxy settings (if used).
 
-`SSH` - if using SSH repositories set the path to the identity file and password here. If you only use HTTPS don't set this.
+`SSH` - if using SSH repositories set the path to the identity file and password here. If using more than one SSH key select the option to scan the `~/.shh` folder for SSH keys, this allows more than one SSH key for different remote hosts. See [SSH Authentication](https://github.com/archimatetool/archi-modelrepository-plugin/wiki/SSH-Authentication) for more details.
 
 `HTTP` - If not enabled you will be prompted for your credentials each time you have to connect to a server (i.e. when refreshing or publishing a model). You can enable this option if you want a seamless experience.
 
