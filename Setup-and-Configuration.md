@@ -7,14 +7,13 @@
 
 You can access the configuration options through Archi's Preferences.
 
-![collab_prefs](https://user-images.githubusercontent.com/600504/104308844-2d4b4780-54c9-11eb-83e2-e18e6f6e88f4.png)
+![collab_preferences](https://user-images.githubusercontent.com/600504/161736729-c2c11243-c61a-4096-aeaa-cb9434a69a7d.png)
 
 #### Global User Details
 
 Every commit is signed with your identity. This identity comprises your `name` and your `email`. Set them as per your requirements.
 
 > Note that you can't change the signature of a commit!
-
 
 #### Workspace
 
