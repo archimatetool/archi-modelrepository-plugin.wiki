@@ -1,6 +1,6 @@
 ### Version 0.8.3 - April 5 2022
 - Use Apache SSHD library to allow for recent SSH keys
-- Add preference to scan `~/.ssh` folder for SSH keys
+- Add preference to scan the `~/.ssh` folder to support multiple SSH keys
 - Use JGit 6.1.0
 - Optimise opening and closing of model in some cases
 
