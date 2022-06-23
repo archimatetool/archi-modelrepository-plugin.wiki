@@ -4,6 +4,8 @@ Connecting to Git repositories is not always straightforward. There can be many 
 
 If you have solved any of these issues please add your comments to this page.
 
+> Note that some Git hosting sites, such as GitHub and BitBucket, requires the use of a Personal Access Token for the password.
+
 ### "git-upload-pack not permitted on..."
 
 This error message can occur for a number of reasons. Unfortunately, this message is not very helpful and is a general purpose message from JGit the git library.
