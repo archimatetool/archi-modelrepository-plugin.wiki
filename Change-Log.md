@@ -1,3 +1,15 @@
+### Version 0.8.4 - July 25 2022
+- Lazily load plug-in if not in use
+- Fetch in background is more robust when exiting app
+- Now packaged as directory rather than a single jar to speed up launching
+- Don't scan files in .ssh folder where the name start with "known_hosts"
+- Set default config core.ignorecase to true on Windows and Mac
+- Better undo commit icon
+- Fix a case where you could commit with a different name or email address and then on the next commit change it to the global one and it wouldn't update
+- The coArchi UI will update the model's name if it's changed when open
+- Set default SSH identity file to id_ed25519
+-  Ensure a Ref's target is used in case it's a symbolic Ref
+
 ### Version 0.8.3 - April 5 2022
 - Use Apache SSHD library to allow for recent SSH keys
 - Add preference to scan the `~/.ssh` folder to support multiple SSH keys
