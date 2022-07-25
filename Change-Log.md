@@ -1,7 +1,7 @@
 ### Version 0.8.4 - July 25 2022
-- Lazily load plug-in if not in use
 - Fetch in background is more robust when exiting app
-- Now packaged as directory rather than a single jar to speed up launching
+- Now packaged as directory in `dropins` folder rather than a single jar to speed up launching
+- Lazily load coArchi on demand
 - Don't scan files in .ssh folder where the name start with "known_hosts"
 - Set default config core.ignorecase to true on Windows and Mac
 - Better undo commit icon
