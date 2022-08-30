@@ -4,7 +4,7 @@ Connecting to Git repositories is not always straightforward. There can be many 
 
 If you have solved any of these issues please add your comments to this page.
 
-> Note that some Git hosting sites, such as GitHub and BitBucket, require the use of a Personal Access Token for the password.
+**Note that some Git hosting sites, such as GitHub and BitBucket, require the use of a Personal Access Token for the password. See https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token**
 
 ### "git-upload-pack not permitted on..."
 
