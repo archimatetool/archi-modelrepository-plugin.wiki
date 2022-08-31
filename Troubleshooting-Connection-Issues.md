@@ -21,7 +21,7 @@ Make sure you use your username and your 'personal access token' as your passwor
 
 ### "git-upload-pack not permitted on..."
 
-This error message can occur for a number of reasons. But its the not permitted word that matters. Unfortunately, this message is not very helpful and is a general purpose message from JGit the git library.
+This error message can occur for a number of reasons. Unfortunately, this message is not very helpful and is a general purpose message from JGit the git library.
 
 Some things to check:
 
