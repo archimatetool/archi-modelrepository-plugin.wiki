@@ -4,12 +4,15 @@ Connecting to Git repositories is not always straightforward. There can be many 
 
 If you have solved any of these issues please add your comments to this page.
 
-## My provider uses Modern Auth
-Thats ok - you can probably use 'Personal access tokens'
-* Check with your git host on how to create them
-  * https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
-  * https://confluence.atlassian.com/bitbucketserver/http-access-tokens-939515499.html
-  * https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html
+## When using HTTPS a Personal Access Token may be needed
+
+Some git hosting providers such as GitHub require the use of a Personal Access Token for HTTPS authentication
+
+Here are some examples on how to create a PAT:
+
+* https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+* https://confluence.atlassian.com/bitbucketserver/http-access-tokens-939515499.html
+* https://docs.gitlab.com/ee/user/profile/personal_access_tokens.html
 
 Make sure you use your username and your 'personal access token' as your password.
 
