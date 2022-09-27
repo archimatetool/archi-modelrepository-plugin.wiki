@@ -1,3 +1,7 @@
+### Version 0.8.5 - September 27 2022
+- Set config.gpgSign to false for a new repository
+- Fix missing CommandStack when using ACLI
+
 ### Version 0.8.4 - July 25 2022
 - Fetch in background is more robust when exiting app
 - Now packaged as directory in `dropins` folder rather than a single jar to speed up launching
