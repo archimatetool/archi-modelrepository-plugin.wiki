@@ -1,3 +1,7 @@
+### Version 0.8.6 - October 6 2022
+- [ACLI] Fix NPE when using SSH with no password
+- SSH repositories now work if a Proxy is set
+
 ### Version 0.8.5 - September 27 2022
 - Set config.gpgSign to false for a new repository
 - Fix missing CommandStack when using ACLI
