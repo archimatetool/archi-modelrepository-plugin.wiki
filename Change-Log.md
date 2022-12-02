@@ -1,3 +1,10 @@
+### Version 0.8.7 - December 2 2022
+- SSH connections will not go through Proxy
+- Ensure Collaboration workspace displays correctly even if file access is denied
+- Check for exception if file access is denied
+- Expose key binding commands (for Archi 5)
+- Internal improvements
+
 ### Version 0.8.6 - October 6 2022
 - [ACLI] Fix NPE when using SSH with no password
 - SSH repositories now work if a Proxy is set
