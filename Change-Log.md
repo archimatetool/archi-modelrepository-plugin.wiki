@@ -2,7 +2,7 @@
 - SSH connections will not go through Proxy
 - Ensure Collaboration workspace displays correctly even if file access is denied
 - Check for exception if file access is denied
-- Expose key binding commands (for Archi 5)
+- Expose commands for key bindings (for Archi 5)
 - Internal improvements
 
 ### Version 0.8.6 - October 6 2022
