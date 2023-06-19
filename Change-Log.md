@@ -1,5 +1,5 @@
 ### Version 0.8.8 - June 19 2023
-- [ACLI] Fix not reading password text file with extra newline chars
+- [ACLI] Fix error when reading password text file with extra newline chars
 - Trees, tables and lists use lexical label comparison based on locale
 
 ### Version 0.8.7 - December 2 2022
