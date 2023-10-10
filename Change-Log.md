@@ -1,3 +1,8 @@
+### Version 0.8.9 - October 10 2023
+- Always ask for HTTPS username and password if preference is set
+- Don't rethrow OperationCanceledException on error, instead throw real exception
+- Check for .ssh folder not present when listing SSH files
+
 ### Version 0.8.8 - June 19 2023
 - [ACLI] Fix error when reading password text file with extra newline chars
 - Trees, tables and lists use lexical label comparison based on locale
