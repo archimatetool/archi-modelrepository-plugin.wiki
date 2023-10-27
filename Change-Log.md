@@ -1,3 +1,6 @@
+### Version 0.9.0 - October 272023
+- Show full error exception in error dialog
+
 ### Version 0.8.9 - October 10 2023
 - Always ask for HTTPS username and password if preference is set
 - Don't rethrow OperationCanceledException on error, instead throw real exception
