@@ -1,4 +1,7 @@
-### Version 0.9.0 - October 272023
+### Version 0.9.1 - November 15 2023
+- Show error status (if any) when publishing
+
+### Version 0.9.0 - October 27 2023
 - Show full error exception in error dialog
 
 ### Version 0.8.9 - October 10 2023
