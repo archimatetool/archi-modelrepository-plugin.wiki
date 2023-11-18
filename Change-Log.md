@@ -1,3 +1,6 @@
+### Version 0.9.2 - November 18 2023
+- Fix error status not showing when publishing
+
 ### Version 0.9.1 - November 15 2023
 - Show error status (if any) when publishing
 
