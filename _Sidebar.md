@@ -13,6 +13,8 @@
   * [[Troubleshooting Connection Issues]]
   * [[Use SSL/TLS with local or private PKI]]
   * [[SSH Authentication]]
+* [[Change Log|Change-Log]]
 * Other Resources
   * [Container image for CI jobs](https://github.com/WoozyMasta/archimate-ci-image)
-* [[Change Log|Change-Log]]
+* Developer
+  * [[Installing JGit]]
