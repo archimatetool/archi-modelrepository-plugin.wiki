@@ -13,6 +13,10 @@
   * [[Troubleshooting Connection Issues]]
   * [[Use SSL/TLS with local or private PKI]]
   * [[SSH Authentication]]
+* Do's & Don'ts and other known issues
+  * [[Planned maintenance window]]
+  * [[File is not directory or folder.xml does not exist]]
+  * [[Partial model recovery]]
 * [[Change Log|Change-Log]]
 * Other Resources
   * [Container image for CI jobs](https://github.com/WoozyMasta/archimate-ci-image)
