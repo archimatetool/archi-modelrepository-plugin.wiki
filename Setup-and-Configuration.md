@@ -19,7 +19,7 @@ Every commit is signed with your identity. This identity comprises your `name` a
 
 The `Collaboration Workspace folder` is by default located in Archi's home folder. This folder contains local copies of all the models that you have in your workspace. In some aspects, it **is** your workspace. You can change this location if required.
 
-If you want the models to refresh in the background, set this here. Background fetch allows Archi to automatically get remote updates to update model status.
+If you want the models to update their status in the background, set this here. Background fetch allows Archi to automatically get remote updates to update a model's status. Note - this does not actually refresh the model.
 
 #### Authentication
 
