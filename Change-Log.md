@@ -1,3 +1,7 @@
+### Version 0.9.3 - February 21 2025
+- Ask to replace new commit message with previous commit message when selecting "Amend last commit instead of creating new one"
+- Internal fixes and improvements
+
 ### Version 0.9.2 - November 18 2023
 - Fix error status not showing when publishing
 
