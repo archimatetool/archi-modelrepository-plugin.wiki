@@ -1,3 +1,8 @@
+### Version 0.9.4 - March 13 2025
+- Fix titles in dialogs not showing
+- Fix History Comment Viewer bolding second line
+- Set config core.hooksPath to blank for a new repository
+
 ### Version 0.9.3 - February 21 2025
 - Ask to replace new commit message with previous commit message when selecting "Amend last commit instead of creating new one"
 - Internal fixes and improvements
@@ -32,7 +37,7 @@
 - SSH repositories now work if a Proxy is set
 
 ### Version 0.8.5 - September 27 2022
-- Set config.gpgSign to false for a new repository
+- Set config commit.gpgSign to false for a new repository
 - Fix missing CommandStack when using ACLI
 
 ### Version 0.8.4 - July 25 2022
