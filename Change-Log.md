@@ -1,3 +1,8 @@
+### Version 0.9.5 - TBD
+- Handle image file errors when exporting and importing models so the model does not fail to load or save
+- Select first row in History View when it gets the focus
+- Check images folder exists before accessing it
+
 ### Version 0.9.4 - March 13 2025
 - Fix titles in dialogs not showing
 - Fix History Comment Viewer bolding second line
