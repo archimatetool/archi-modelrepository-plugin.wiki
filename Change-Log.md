@@ -1,3 +1,7 @@
+### Version 0.9.6 - June 15 2026
+- Fix user repository folder location change not taking effect if the folder did not exist
+- Internal changes to error logging
+
 ### Version 0.9.5 - December 30 2025
 - Handle image file errors when exporting and importing models so the model does not fail to load or save
 - Select first row in History View when it gets the focus
