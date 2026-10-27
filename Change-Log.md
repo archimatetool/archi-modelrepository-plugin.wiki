@@ -1,3 +1,6 @@
+### Version 0.9.8 - October 27 2026
+- Support different model folder structures
+
 ### Version 0.9.7 - August 25 2026
 - Add "*.bak" and ".DS_Store ignore patterns to .git/info/exclude when cloning or creating a new repository
 - Don't load non XML files as elements in GraficoModelImporter
