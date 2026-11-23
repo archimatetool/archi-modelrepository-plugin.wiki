@@ -1,3 +1,8 @@
+### Version 1.0.0 - November 23 2026
+- Changed version numbering to 1.x.x
+- Requires minimum of Archi 5.6
+- Uses later versions of JGit
+
 ### Version 0.9.8 - October 27 2026
 - Support different model folder structures
 
